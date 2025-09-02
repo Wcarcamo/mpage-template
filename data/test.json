@@ -1,0 +1,19 @@
+{
+    "META": {
+        "CODE": 0,
+        "MSG": "SUCCESS",
+        "PRG": "99_TEST",
+        "DATE": "2023-09-22T15:13:26",
+        "UID": 3768793.000000,
+        "NAME": "WC",
+        "POSITION": "DBA",
+        "PARAMETERS": "\"MINE\", 9090977"
+    },
+    "DATA": [
+        {
+            "NAME": "WC",
+            "CREATE_DT": "2024-03-12T14:07:05",
+            "NUM": 2010
+        }
+    ]
+}
